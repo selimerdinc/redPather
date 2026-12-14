@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Red Pather — Mobil test otomasyonu için element denetleyici</title>
+  <meta name="description" content="Red Pather, Appium ile bağlandığın Android ve iOS ekranını tarar, her element için en kararlı locator'ı sağlık skoruyla önerir ve kaydettiğin adımları Robot Framework ya da Pytest koduna çevirir.">
+  <link rel="canonical" href="https://redpather.selimerdinc.com/">
+  <meta name="theme-color" content="#16111a">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:site_name" content="Red Pather">
+  <meta property="og:title" content="Red Pather — Doğru locator, ilk denemede">
+  <meta property="og:description" content="Appium tabanlı element denetleyici ve XPath üretici. Ücretsiz ve açık kaynak.">
+  <meta property="og:url" content="https://redpather.selimerdinc.com/">
+  <meta property="og:image" content="https://redpather.selimerdinc.com/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/icon-192.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#icerik">İçeriğe geç</a>
+
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/" aria-label="Red Pather ana sayfa">
+        <img src="/assets/icon.webp" width="32" height="32" alt="">
+        <span>Red Pather</span>
+      </a>
+      <nav aria-label="Sayfa içi">
+        <a href="#ozellikler">Özellikler</a>
+        <a href="#kurulum">Kurulum</a>
+        <a href="#sss">SSS</a>
+        <a href="https://github.com/selimerdinc/redPather">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="icerik">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Doğru locator, ilk denemede.</h1>
+          <p class="lead">Red Pather, Appium ile bağlandığın Android ya da iOS ekranını tarar, tıklanabilir her elementi bulur ve en kararlı locator'ı sağlık skoruyla önerir. Kaydettiğin adımları Robot Framework ya da Pytest koduna çevirir.</p>
+          <div class="actions">
+            <a class="btn btn-primary" data-download data-repo="selimerdinc/redPather" data-ext=".zip" href="https://github.com/selimerdinc/redPather/releases/latest">
+              Red Pather'ı indir
+              <small>Sürüm <span data-version>1.3.3</span>, ZIP</small>
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/selimerdinc/redPather">Kaynak kodu</a>
+          </div>
+          <div class="cmd">
+            <code>brew tap selimerdinc/redpather &amp;&amp; brew install --cask redpather</code>
+            <button type="button" data-copy="brew tap selimerdinc/redpather &amp;&amp; brew install --cask redpather">Kopyala</button>
+          </div>
+          <p class="req">macOS · Apple Silicon · Appium 2 gerekir</p>
+        </div>
+
+        <div class="stage" aria-hidden="true">
+          <div class="window">
+            <div class="window-bar"><i></i><i></i><i></i><span>Red Pather</span></div>
+            <div class="window-body">
+              <div class="device">
+                <div class="screen">
+                  <div class="m-bar"></div>
+                  <div class="m-title el"></div>
+                  <div class="m-input el"></div>
+                  <div class="m-input el"></div>
+                  <div class="m-link el"></div>
+                  <div class="m-button el el-selected"><span>Button</span></div>
+                </div>
+              </div>
+              <div class="locators">
+                <p class="loc-head">Locator'lar</p>
+                <div class="loc">
+                  <span class="loc-kind">id</span>
+                  <code>login_button</code>
+                  <span class="score s-high">98</span>
+                </div>
+                <div class="loc">
+                  <span class="loc-kind">accessibility id</span>
+                  <code>Giriş yap</code>
+                  <span class="score s-high">92</span>
+                </div>
+                <div class="loc">
+                  <span class="loc-kind">xpath</span>
+                  <code>//Button[@text="Giriş yap"]</code>
+                  <span class="score s-mid">71</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ozellikler" class="section">
+      <div class="wrap">
+        <h2>Neler yapabilirsin</h2>
+        <div class="features">
+          <article class="card card-wide">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><rect x="8" y="8" width="8" height="8" rx="1"/></svg>
+            <h3>TrueScan ile tarama</h3>
+            <p>Ekran görüntüsünü ve XML hiyerarşisini birleştirip tıklanabilir her alanı haritalar. DeepScan, sayfayı kendisi kaydırarak tüm elementleri tek taramada toplar.</p>
+          </article>
+          <article class="card card-wide">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M4 19h16M7 16V9M12 16V5M17 16v-4"/></svg>
+            <h3>Sağlık skorlu locator'lar</h3>
+            <p>ID, Accessibility ID, XPath ve Relative stratejilerini dener; en kararlı olanı skoruyla birlikte en üstte gösterir.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v4h-4"/></svg>
+            <h3>Self-Healing XPath</h3>
+            <p>Uygulama güncellense de elementin yeni yerini bulmaya çalışan esnek XPath'ler üretir.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M12 3l2.2 5.3L19.5 10l-5.3 2.2L12 17.5l-2.2-5.3L4.5 10l5.3-1.7z"/><path d="M19 17l.8 1.7L21.5 19.5l-1.7.8L19 22l-.8-1.7-1.7-.8 1.7-.8z"/></svg>
+            <h3>Gemini ile yardım</h3>
+            <p>Elementlere anlamlı adlar verir, ekran görüntüsündeki arayüz hatalarını raporlar, testi Android ile iOS arasında eşler.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" class="fill"/></svg>
+            <h3>Kaydet, koda çevir</h3>
+            <p>Dokunma, kaydırma ve yazma adımlarını kaydeder; Robot Framework ya da Pytest dosyası olarak çıkarır.</p>
+          </article>
+          <article class="card">
+            <svg class="ico" viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>
+            <h3>Crash Detective</h3>
+            <p>Uygulama çöktüğü anda son 10 adımı, ekran görüntüsünü ve teknik açıklamayı içeren bir Jira kaydı açar.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="baslangic" class="section">
+      <div class="wrap">
+        <h2>Hızlı başlangıç</h2>
+        <ol class="steps steps-4">
+          <li>
+            <h3>Appium'u başlat</h3>
+            <p><code>appium --base-path /wd/hub</code></p>
+          </li>
+          <li>
+            <h3>Red Pather'ı aç</h3>
+            <p>Uygulamalar klasöründen ya da terminalde <code>redpather</code> yazarak.</p>
+          </li>
+          <li>
+            <h3>Ayarları gir</h3>
+            <p>Cihaz bilgilerini ve yapay zekâ özellikleri için Gemini API anahtarını ayarlar ekranından gir.</p>
+          </li>
+          <li>
+            <h3>Tara</h3>
+            <p><kbd>⌘</kbd> <kbd>S</kbd> ile ilk taramanı yap ve elementleri yakalamaya başla.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="kisayollar" class="section">
+      <div class="wrap narrow">
+        <h2>Kısayollar</h2>
+        <table class="keys">
+          <thead><tr><th scope="col">Kısayol</th><th scope="col">Ne yapar</th></tr></thead>
+          <tbody>
+            <tr><td><kbd>⌘</kbd> <kbd>S</kbd></td><td>Ekranı hemen tarar</td></tr>
+            <tr><td><kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>R</kbd></td><td>Cihaz ekranını yeniler</td></tr>
+            <tr><td><kbd>⌘</kbd> <kbd>F</kbd></td><td>Element arar</td></tr>
+            <tr><td><kbd>Esc</kbd></td><td>Açık pencereleri kapatır</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="kurulum" class="section">
+      <div class="wrap">
+        <h2>Kurulum</h2>
+        <div class="tabs">
+          <input type="radio" name="kurulum" id="kur-brew" checked>
+          <label for="kur-brew">Homebrew</label>
+          <input type="radio" name="kurulum" id="kur-dmg">
+          <label for="kur-dmg">ZIP</label>
+
+          <div class="panel" id="panel-brew">
+            <p>Önerilen yol. Terminalde sırayla çalıştır:</p>
+<pre><code>brew tap selimerdinc/redpather
+brew install --cask redpather</code></pre>
+            <p>Yeni sürüm çıktığında güncellemek için:</p>
+<pre><code>brew upgrade --cask redpather</code></pre>
+          </div>
+
+          <div class="panel" id="panel-dmg">
+            <ol class="plain">
+              <li><a href="https://github.com/selimerdinc/redPather/releases/latest">GitHub Releases</a> sayfasından son <b>ZIP dosyasını</b> indir ve aç.</li>
+              <li><b>RedPather.app</b>'i Uygulamalar klasörüne taşı.</li>
+              <li>Uygulama geliştirici imzası taşımadığı için macOS ilk açılışta durdurabilir. Uygulamalar klasöründe Red Pather'a sağ tıklayıp <b>Aç</b> de.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="sss" class="section">
+      <div class="wrap narrow">
+        <h2>Sık sorulanlar</h2>
+        <details>
+          <summary>Ücretsiz mi?</summary>
+          <p>Evet. Red Pather MIT lisanslı, açık kaynak bir proje.</p>
+        </details>
+        <details>
+          <summary>Appium kurulu olmak zorunda mı?</summary>
+          <p>Evet. Red Pather cihaza Appium 2 üzerinden bağlanır; taramadan önce Appium sunucusunun çalışıyor olması gerekir.</p>
+        </details>
+        <details>
+          <summary>Gemini API anahtarı gerekli mi?</summary>
+          <p>Yapay zekâ destekli özellikler (adlandırma, görsel denetim, platform eşleme, kod üretimi) için gerekir. Anahtarı ayarlar ekranından girebilirsin.</p>
+        </details>
+        <details>
+          <summary>Hangi platformları destekliyor?</summary>
+          <p>Appium'un bağlanabildiği Android ve iOS cihazlarını ve emülatörlerini.</p>
+        </details>
+        <details>
+          <summary>Intel Mac'te çalışır mı?</summary>
+          <p>Hazır paket Apple Silicon için derleniyor. Diğer bilgisayarlarda Python ile kaynak koddan çalıştırabilirsin: depoyu klonla, <code>pip install -r requirements.txt</code>, ardından <code>python app.py</code>.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>Red Pather, <a href="https://selimerdinc.com">Selim Erdinç</a> tarafından geliştiriliyor.</p>
+      <p><a href="https://github.com/selimerdinc/redPather/releases">Sürümler</a> <a href="https://github.com/selimerdinc/redPather/issues">Hata bildir</a></p>
+    </div>
+  </footer>
+</body>
+</html>
