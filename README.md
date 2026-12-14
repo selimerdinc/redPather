@@ -54,7 +54,7 @@ Red Pather, performans ve kararlılık için modüler bir yapıda tasarlanmışt
 En hızlı ve sorunsuz kurulum yöntemi budur:
 ```bash
 brew tap selimerdinc/redpather
-brew install redpather
+brew install --cask redpather
 ```
 
 ### 2. Manuel Kurulum (Python)
